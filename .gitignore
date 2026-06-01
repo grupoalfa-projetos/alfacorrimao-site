@@ -1,0 +1,19 @@
+@"
+.wrangler/
+node_modules/
+dist/
+build/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+.cache/
+.parcel-cache/
+.vite/
+enviar para GPT/
+"@ | Set-Content .gitignore -Encoding UTF8
