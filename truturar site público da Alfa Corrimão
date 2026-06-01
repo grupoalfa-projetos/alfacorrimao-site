@@ -1,0 +1,217 @@
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+ .gitignore                                         |   11 [32m+[m[31m-[m
+ .../00-admin/BACKLOG_CONTEUDOS_REDES.md            |   33 [31m-[m
+ .../00-admin/BRIEFING_MASTER_ALFA_CORRIMAO.md      |   46 [31m-[m
+ conteudo-marketing/00-admin/HANDOFF_PARA_CODEX.md  |   30 [31m-[m
+ .../00-admin/MAPA_IMAGENS_SERVICOS.md              |  199 [31m---[m
+ .../00-admin/MAPA_VIDEO_INSTITUCIONAL.md           |   23 [31m-[m
+ .../00-admin/MATRIZ_PRODUTO_DOR_OBJECAO.md         |   27 [31m-[m
+ .../00-admin/PADRAO_NOMES_ARQUIVOS.md              |   44 [31m-[m
+ .../00-admin/PLANO_CONTEUDO_AUDIOVISUAL.md         |   42 [31m-[m
+ conteudo-marketing/00-admin/PROXIMO_PASSO_DINNY.md |   27 [31m-[m
+ .../00-admin/README_PROJETO_ALFA_CORRIMAO.md       |   40 [31m-[m
+ .../00-admin/SITE_COPY_ALFA_CORRIMAO.md            |   79 [31m-[m
+ .../00-admin/apresentacao_alfa_corrimao_leve.pdf   |  229 [31m---[m
+ conteudo-marketing/00-admin/leiatudoisso           | 1522 [31m--------------------[m
+ conteudo-marketing/README_CONTEUDO.md              |   18 [31m-[m
+ site-novo/README_SITE.md                           |   22 [31m-[m
+ site-novo/adequacao-abnt-avcb.html                 |   38 [31m-[m
+ ...imgi_10_corrimao_aluminio_rampa_07-300x300.jpg" |  Bin [31m33864[m -> [32m0[m bytes
+ ...mgi_11_corrimao_aco-inox_alfa-4_02-300x300.jpg" |  Bin [31m16168[m -> [32m0[m bytes
+ ...imgi_12_corrimao_aluminio_rampa_04-300x300.jpg" |  Bin [31m28709[m -> [32m0[m bytes
+ ...mgi_13_corrimao_aluminio_alfa-4_05-300x300.jpg" |  Bin [31m22919[m -> [32m0[m bytes
+ ...imgi_14_corrimao_aluminio_rampa_08-300x300.jpg" |  Bin [31m18383[m -> [32m0[m bytes
+ ...mgi_15_corrimao_aluminio_alfa-4_04-300x300.jpg" |  Bin [31m13620[m -> [32m0[m bytes
+ ...imgi_16_corrimao_aluminio_rampa_06-300x300.jpg" |  Bin [31m17482[m -> [32m0[m bytes
+ ...mgi_17_corrimao_aluminio_alfa-4_03-300x300.jpg" |  Bin [31m13085[m -> [32m0[m bytes
+ ...imgi_18_corrimao_aluminio_rampa_05-300x300.jpg" |  Bin [31m14341[m -> [32m0[m bytes
+ ...mgi_19_corrimao_aluminio_alfa-4_02-300x300.jpg" |  Bin [31m12756[m -> [32m0[m bytes
+ .../imgi_1_carregador.gif"                         |  Bin [31m30942[m -> [32m0[m bytes
+ ...imgi_20_corrimao_aluminio_rampa_03-300x300.jpg" |  Bin [31m19431[m -> [32m0[m bytes
+ ...mgi_21_corrimao_aluminio_alfa-4_01-300x300.jpg" |  Bin [31m13645[m -> [32m0[m bytes
+ ..._guarda-corpo_aco-inox_alfa-5_01-1-300x300.jpg" |  Bin [31m28189[m -> [32m0[m bytes
+ ...23_guarda-corpo_aco-inox_alfa-5_01-300x300.jpg" |  Bin [31m30652[m -> [32m0[m bytes
+ ...24_guarda-corpo_aco-inox_alfa-5_03-300x300.jpg" |  Bin [31m19920[m -> [32m0[m bytes
+ ...25_guarda-corpo_aco-inox_alfa-5_02-300x300.jpg" |  Bin [31m20242[m -> [32m0[m bytes
+ ...26_guarda-corpo_aco-inox_alfa-5_04-300x300.jpg" |  Bin [31m29180[m -> [32m0[m bytes
+ ...27_guarda-corpo_aco-inox_alfa-4_04-300x300.jpg" |  Bin [31m21230[m -> [32m0[m bytes
+ ...28_guarda-corpo_aco-inox_alfa-4_03-300x300.jpg" |  Bin [31m23432[m -> [32m0[m bytes
+ ...29_guarda-corpo_aco-inox_alfa-4_01-300x300.jpg" |  Bin [31m22277[m -> [32m0[m bytes
+ ...imgi_30_corrimao_aluminio_rampa_02-300x300.jpg" |  Bin [31m31232[m -> [32m0[m bytes
+ ...imgi_31_corrimao_aluminio_rampa_01-300x300.jpg" |  Bin [31m28719[m -> [32m0[m bytes
+ ...mgi_32_corrimao_aco-inox_alfa-4_04-300x300.jpg" |  Bin [31m21132[m -> [32m0[m bytes
+ .../imgi_33_receita-federal.png"                   |  Bin [31m17069[m -> [32m0[m bytes
+ .../imgi_34_pagebox_logo_branco-branco.png"        |  Bin [31m2343[m -> [32m0[m bytes
+ .../imgi_35_receita-federal.png"                   |  Bin [31m17069[m -> [32m0[m bytes
+ .../imgi_36_textura_parede.png"                    |  Bin [31m85645[m -> [32m0[m bytes
+ ..._3_guarda-corpo_aco-inox_alfa-4_02-300x300.jpg" |  Bin [31m22115[m -> [32m0[m bytes
+ ..._4_guarda-corpo_aluminio_alfa-5_01-300x300.jpg" |  Bin [31m26745[m -> [32m0[m bytes
+ ...imgi_5_corrimao_aluminio_alfa-4_06-300x300.jpg" |  Bin [31m33626[m -> [32m0[m bytes
+ .../imgi_6_corrimao_aco-inox_rampa_01-300x300.jpg" |  Bin [31m38567[m -> [32m0[m bytes
+ ...imgi_7_corrimao_aco-inox_alfa-4_05-300x300.jpg" |  Bin [31m19729[m -> [32m0[m bytes
+ .../imgi_8_corrimao_aco-inox_rampa_02-300x300.jpg" |  Bin [31m21713[m -> [32m0[m bytes
+ ...imgi_9_corrimao_aco-inox_alfa-4_03-300x300.jpg" |  Bin [31m15136[m -> [32m0[m bytes
+ ...10_guarda-corpo_aco-inox_alfa-4_02-300x300.jpg" |  Bin [31m22115[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_82-300x300.jpg" |  Bin [31m26315[m -> [32m0[m bytes
+ ...i_12_fechamento_vidro-temperado_17-300x300.jpg" |  Bin [31m18701[m -> [32m0[m bytes
+ ...i_13_fechamento_vidro-temperado_16-300x300.jpg" |  Bin [31m17882[m -> [32m0[m bytes
+ ...i_14_fechamento_vidro-temperado_15-300x300.jpg" |  Bin [31m29552[m -> [32m0[m bytes
+ ...15_guarda-corpo_aluminio_alfa-5_01-300x300.jpg" |  Bin [31m26745[m -> [32m0[m bytes
+ ...mgi_16_corrimao_aluminio_alfa-4_06-300x300.jpg" |  Bin [31m33626[m -> [32m0[m bytes
+ ...imgi_17_corrimao_aco-inox_rampa_01-300x300.jpg" |  Bin [31m38567[m -> [32m0[m bytes
+ .../imgi_18_receita-federal.png"                   |  Bin [31m17069[m -> [32m0[m bytes
+ .../imgi_19_pagebox_logo_branco-branco.png"        |  Bin [31m2343[m -> [32m0[m bytes
+ .../imgi_1_carregador.gif"                         |  Bin [31m30942[m -> [32m0[m bytes
+ .../imgi_20_receita-federal.png"                   |  Bin [31m17069[m -> [32m0[m bytes
+ .../imgi_21_heroshot_01 (1).jpg"                   |  Bin [31m344941[m -> [32m0[m bytes
+ .../imgi_21_heroshot_01.jpg"                       |  Bin [31m344941[m -> [32m0[m bytes
+ .../imgi_22_textura_parede.png"                    |  Bin [31m85645[m -> [32m0[m bytes
+ .../imgi_2_alfacorrimao_logo.png"                  |  Bin [31m12725[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_01-300x300.jpg" |  Bin [31m26877[m -> [32m0[m bytes
+ ...rimao_aluminio-vidro_alfa-glass_01-300x300.jpg" |  Bin [31m15219[m -> [32m0[m bytes
+ ...imgi_5_corrimao_aco-inox_alfa-3_37-300x300.jpg" |  Bin [31m16358[m -> [32m0[m bytes
+ ...imgi_6_corrimao_aco-inox_alfa-3_23-300x300.jpg" |  Bin [31m24408[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_74-300x300.jpg" |  Bin [31m25978[m -> [32m0[m bytes
+ ...corpo_aco-inox-vidro_alfa-glass_17-300x300.jpg" |  Bin [31m17862[m -> [32m0[m bytes
+ ..._9_guarda-corpo_aco-inox_alfa-3_02-300x300.jpg" |  Bin [31m16381[m -> [32m0[m bytes
+ ...mgi_10_corrimao_aco-inox_parede_04-300x300.jpg" |  Bin [31m14956[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_04-300x300.jpg" |  Bin [31m10980[m -> [32m0[m bytes
+ ...rimao_aluminio-vidro_alfa-glass_02-300x300.jpg" |  Bin [31m18993[m -> [32m0[m bytes
+ ...mgi_13_corrimao_aluminio_alfa-3_06-300x300.jpg" |  Bin [31m16898[m -> [32m0[m bytes
+ ...mgi_14_corrimao_aco-inox_alfa-3_51-300x300.jpg" |  Bin [31m14581[m -> [32m0[m bytes
+ ...mgi_15_corrimao_aco-inox_alfa-4_05-300x300.jpg" |  Bin [31m19729[m -> [32m0[m bytes
+ ..._corrimao_aco-inox-vidro_bottom_09-300x300.jpg" |  Bin [31m20379[m -> [32m0[m bytes
+ ...imgi_17_corrimao_aco-inox_rampa_02-300x300.jpg" |  Bin [31m21713[m -> [32m0[m bytes
+ ...mgi_18_corrimao_aluminio_parede_06-300x300.jpg" |  Bin [31m14723[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_77-300x300.jpg" |  Bin [31m15515[m -> [32m0[m bytes
+ .../imgi_1_carregador.gif"                         |  Bin [31m30942[m -> [32m0[m bytes
+ ...rimao_aco-inox-vidro_alfa-glass_16-300x300.jpg" |  Bin [31m13706[m -> [32m0[m bytes
+ ...mgi_21_corrimao_aluminio_alfa-3_20-300x300.jpg" |  Bin [31m17737[m -> [32m0[m bytes
+ ...mgi_22_corrimao_aco-inox_alfa-3_56-300x300.jpg" |  Bin [31m20173[m -> [32m0[m bytes
+ ...mgi_23_corrimao_aco-inox_alfa-4_03-300x300.jpg" |  Bin [31m15136[m -> [32m0[m bytes
+ ..._corrimao_aco-inox-vidro_bottom_05-300x300.jpg" |  Bin [31m16202[m -> [32m0[m bytes
+ ...imgi_25_corrimao_aluminio_rampa_07-300x300.jpg" |  Bin [31m33864[m -> [32m0[m bytes
+ ...mgi_26_corrimao_aco-inox_parede_04-300x300.jpg" |  Bin [31m20658[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_05-300x300.jpg" |  Bin [31m22498[m -> [32m0[m bytes
+ ...rimao_aco-inox-vidro_alfa-glass_15-300x300.jpg" |  Bin [31m31711[m -> [32m0[m bytes
+ ...mgi_29_corrimao_aluminio_alfa-3_08-300x300.jpg" |  Bin [31m13905[m -> [32m0[m bytes
+ .../imgi_2_alfacorrimao_logo.png"                  |  Bin [31m12725[m -> [32m0[m bytes
+ ...mgi_30_corrimao_aco-inox_alfa-3_50-300x300.jpg" |  Bin [31m15077[m -> [32m0[m bytes
+ ...mgi_31_corrimao_aco-inox_alfa-4_02-300x300.jpg" |  Bin [31m16168[m -> [32m0[m bytes
+ ..._corrimao_aco-inox-vidro_bottom_04-300x300.jpg" |  Bin [31m21949[m -> [32m0[m bytes
+ ...imgi_33_corrimao_aluminio_rampa_04-300x300.jpg" |  Bin [31m28709[m -> [32m0[m bytes
+ ...mgi_34_corrimao_aco-inox_parede_09-300x300.jpg" |  Bin [31m19342[m -> [32m0[m bytes
+ .../imgi_35_receita-federal.png"                   |  Bin [31m17069[m -> [32m0[m bytes
+ .../imgi_36_pagebox_logo_branco-branco.png"        |  Bin [31m2343[m -> [32m0[m bytes
+ .../imgi_38_receita-federal.png"                   |  Bin [31m17069[m -> [32m0[m bytes
+ .../imgi_39_textura_parede.png"                    |  Bin [31m85645[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_01-300x300.jpg" |  Bin [31m26877[m -> [32m0[m bytes
+ ...rimao_aluminio-vidro_alfa-glass_01-300x300.jpg" |  Bin [31m15219[m -> [32m0[m bytes
+ ...imgi_5_corrimao_aco-inox_alfa-3_37-300x300.jpg" |  Bin [31m16358[m -> [32m0[m bytes
+ ...imgi_6_corrimao_aco-inox_alfa-3_23-300x300.jpg" |  Bin [31m24408[m -> [32m0[m bytes
+ ...imgi_7_corrimao_aluminio_alfa-4_06-300x300.jpg" |  Bin [31m33626[m -> [32m0[m bytes
+ ..._corrimao_aco-inox-vidro_bottom_06-300x300.jpg" |  Bin [31m16137[m -> [32m0[m bytes
+ .../imgi_9_corrimao_aco-inox_rampa_01-300x300.jpg" |  Bin [31m38567[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_82-300x300.jpg" |  Bin [31m26315[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_77-300x300.jpg" |  Bin [31m15515[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_81-300x300.jpg" |  Bin [31m26092[m -> [32m0[m bytes
+ ..._guarda-corpo_aco-inox_alfa-5_01-1-300x300.jpg" |  Bin [31m28189[m -> [32m0[m bytes
+ ...14_guarda-corpo_aco-inox_alfa-5_01-300x300.jpg" |  Bin [31m30652[m -> [32m0[m bytes
+ ...15_guarda-corpo_aco-inox_alfa-5_03-300x300.jpg" |  Bin [31m19920[m -> [32m0[m bytes
+ ...16_guarda-corpo_aco-inox_alfa-5_02-300x300.jpg" |  Bin [31m20242[m -> [32m0[m bytes
+ ...17_guarda-corpo_aco-inox_alfa-5_04-300x300.jpg" |  Bin [31m29180[m -> [32m0[m bytes
+ ...18_guarda-corpo_aco-inox_alfa-4_04-300x300.jpg" |  Bin [31m21230[m -> [32m0[m bytes
+ ...19_guarda-corpo_aco-inox_alfa-4_03-300x300.jpg" |  Bin [31m23432[m -> [32m0[m bytes
+ .../imgi_1_carregador.gif"                         |  Bin [31m30942[m -> [32m0[m bytes
+ ...20_guarda-corpo_aco-inox_alfa-4_01-300x300.jpg" |  Bin [31m22277[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_80-300x300.jpg" |  Bin [31m16378[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_79-300x300.jpg" |  Bin [31m12061[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_78-300x300.jpg" |  Bin [31m14620[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_76-300x300.jpg" |  Bin [31m22206[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_73-300x300.jpg" |  Bin [31m24994[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_72-300x300.jpg" |  Bin [31m18836[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_71-300x300.jpg" |  Bin [31m14557[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_70-300x300.jpg" |  Bin [31m18164[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_69-300x300.jpg" |  Bin [31m22071[m -> [32m0[m bytes
+ .../imgi_2_alfacorrimao_logo.png"                  |  Bin [31m12725[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_68-300x300.jpg" |  Bin [31m19486[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_67-300x300.jpg" |  Bin [31m15435[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_66-300x300.jpg" |  Bin [31m16961[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_65-300x300.jpg" |  Bin [31m20911[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_63-300x300.jpg" |  Bin [31m21375[m -> [32m0[m bytes
+ .../imgi_35_receita-federal.png"                   |  Bin [31m17069[m -> [32m0[m bytes
+ .../imgi_36_pagebox_logo_branco-branco.png"        |  Bin [31m2343[m -> [32m0[m bytes
+ .../imgi_38_receita-federal.png"                   |  Bin [31m17069[m -> [32m0[m bytes
+ .../imgi_39_textura_parede.png"                    |  Bin [31m85645[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_74-300x300.jpg" |  Bin [31m25978[m -> [32m0[m bytes
+ ...corpo_aco-inox-vidro_alfa-glass_17-300x300.jpg" |  Bin [31m17862[m -> [32m0[m bytes
+ ..._5_guarda-corpo_aco-inox_alfa-3_02-300x300.jpg" |  Bin [31m16381[m -> [32m0[m bytes
+ ..._6_guarda-corpo_aco-inox_alfa-4_02-300x300.jpg" |  Bin [31m22115[m -> [32m0[m bytes
+ ..._7_guarda-corpo_aluminio_alfa-5_01-300x300.jpg" |  Bin [31m26745[m -> [32m0[m bytes
+ ...rda-corpo_aco-inox-vidro_bottom_04-300x300.jpg" |  Bin [31m9993[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_64-300x300.jpg" |  Bin [31m20184[m -> [32m0[m bytes
+ .../imgi_1_carregador.gif"                         |  Bin [31m30942[m -> [32m0[m bytes
+ .../imgi_2_alfacorrimao_logo.png"                  |  Bin [31m12725[m -> [32m0[m bytes
+ .../imgi_3_receita-federal.png"                    |  Bin [31m17069[m -> [32m0[m bytes
+ .../imgi_4_pagebox_logo_branco-branco.png"         |  Bin [31m2343[m -> [32m0[m bytes
+ .../imgi_5_receita-federal.png"                    |  Bin [31m17069[m -> [32m0[m bytes
+ .../imgi_6_textura_parede.png"                     |  Bin [31m85645[m -> [32m0[m bytes
+ ...i_10_fechamento_vidro-temperado_10-300x300.jpg" |  Bin [31m25145[m -> [32m0[m bytes
+ ...i_11_fechamento_vidro-temperado_08-300x300.jpg" |  Bin [31m28124[m -> [32m0[m bytes
+ ...i_12_fechamento_vidro-temperado_07-300x300.jpg" |  Bin [31m21336[m -> [32m0[m bytes
+ ...i_13_fechamento_vidro-temperado_06-300x300.jpg" |  Bin [31m15546[m -> [32m0[m bytes
+ ...i_14_fechamento_vidro-temperado_03-300x300.jpg" |  Bin [31m17495[m -> [32m0[m bytes
+ ...i_15_fechamento_vidro-temperado_02-300x300.jpg" |  Bin [31m26028[m -> [32m0[m bytes
+ ...i_16_fechamento_vidro-temperado_05-300x300.jpg" |  Bin [31m26934[m -> [32m0[m bytes
+ ...i_17_fechamento_vidro-temperado_09-300x300.jpg" |  Bin [31m17173[m -> [32m0[m bytes
+ ...i_18_fechamento_vidro-temperado_01-300x300.jpg" |  Bin [31m20001[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_81-300x300.jpg" |  Bin [31m26092[m -> [32m0[m bytes
+ .../imgi_1_carregador.gif"                         |  Bin [31m30942[m -> [32m0[m bytes
+ ..._20_portaozinho_vidro-temperado_05-300x300.jpg" |  Bin [31m16681[m -> [32m0[m bytes
+ ..._21_portaozinho_vidro-temperado_04-300x300.jpg" |  Bin [31m21653[m -> [32m0[m bytes
+ ..._22_portaozinho_vidro-temperado_03-300x300.jpg" |  Bin [31m20552[m -> [32m0[m bytes
+ ..._23_portaozinho_vidro-temperado_02-300x300.jpg" |  Bin [31m16321[m -> [32m0[m bytes
+ ..._24_portaozinho_vidro-temperado_01-300x300.jpg" |  Bin [31m12208[m -> [32m0[m bytes
+ ..._porta_aluminio_vidro-temperado_02-300x300.jpg" |  Bin [31m11259[m -> [32m0[m bytes
+ ..._porta_aluminio_vidro-temperado_01-300x300.jpg" |  Bin [31m9387[m -> [32m0[m bytes
+ ..._porta_aco-inox_vidro-temperado_01-300x300.jpg" |  Bin [31m12570[m -> [32m0[m bytes
+ ...janela_aluminio_vidro-temperado_04-300x300.jpg" |  Bin [31m15652[m -> [32m0[m bytes
+ ...janela_aluminio_vidro-temperado_01-300x300.jpg" |  Bin [31m14160[m -> [32m0[m bytes
+ .../imgi_2_alfacorrimao_logo.png"                  |  Bin [31m12725[m -> [32m0[m bytes
+ ...janela_aluminio_vidro-temperado_03-300x300.jpg" |  Bin [31m12666[m -> [32m0[m bytes
+ ...janela_aluminio_vidro-temperado_02-300x300.jpg" |  Bin [31m16550[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_21-300x300.jpg" |  Bin [31m31715[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_20-300x300.jpg" |  Bin [31m33575[m -> [32m0[m bytes
+ .../imgi_34_receita-federal.png"                   |  Bin [31m17069[m -> [32m0[m bytes
+ .../imgi_35_pagebox_logo_branco-branco.png"        |  Bin [31m2343[m -> [32m0[m bytes
+ .../imgi_37_receita-federal.png"                   |  Bin [31m17069[m -> [32m0[m bytes
+ .../imgi_38_textura_parede.png"                    |  Bin [31m85645[m -> [32m0[m bytes
+ ...o_aco-inox-vidro_alfa-top-glass_82-300x300.jpg" |  Bin [31m26315[m -> [32m0[m bytes
+ ...gi_4_fechamento_vidro-temperado_17-300x300.jpg" |  Bin [31m18701[m -> [32m0[m bytes
+ ...gi_5_fechamento_vidro-temperado_16-300x300.jpg" |  Bin [31m17882[m -> [32m0[m bytes
+ ...gi_6_fechamento_vidro-temperado_15-300x300.jpg" |  Bin [31m29552[m -> [32m0[m bytes
+ ...gi_7_fechamento_vidro-temperado_14-300x300.jpg" |  Bin [31m15378[m -> [32m0[m bytes
+ ...gi_8_fechamento_vidro-temperado_13-300x300.jpg" |  Bin [31m17368[m -> [32m0[m bytes
+ ...gi_9_fechamento_vidro-temperado_12-300x300.jpg" |  Bin [31m20363[m -> [32m0[m bytes
+ .../assets/logos/imgi_2_alfacorrimao_logo.png      |  Bin [31m12725[m -> [32m0[m bytes
+ site-novo/box-banheiro.html                        |   37 [31m-[m
+ site-novo/coberturas-pergolados.html               |   37 [31m-[m
+ site-novo/contato.html                             |   30 [31m-[m
+ site-novo/corrimaos.html                           |   39 [31m-[m
+ site-novo/estruturas-metalicas.html                |   37 [31m-[m
+ site-novo/fechamento-sacadas.html                  |   39 [31m-[m
+ site-novo/garantia-condicoes.html                  |   30 [31m-[m
+ site-novo/guarda-corpos.html                       |   39 [31m-[m
+ site-novo/index.html                               |  432 [31m------[m
+ site-novo/politica-de-cookies.html                 |   30 [31m-[m
+ site-novo/politica-de-privacidade.html             |   30 [31m-[m
+ site-novo/portas-janelas-vidro.html                |   39 [31m-[m
+ site-novo/portfolio.html                           |   30 [31m-[m
+ site-novo/quem-somos.html                          |   30 [31m-[m
+ site-novo/rampas-acessibilidade.html               |   39 [31m-[m
+ site-novo/script.js                                |  180 [31m---[m
+ site-novo/solucoes-sob-medida.html                 |   39 [31m-[m
+ site-novo/style.css                                | 1246 [31m----------------[m
+ site-novo/termos-de-uso.html                       |   30 [31m-[m
+ site-novo/vidros-temperados.html                   |   39 [31m-[m
+ 215 files changed, 5 insertions(+), 4877 deletions(-)

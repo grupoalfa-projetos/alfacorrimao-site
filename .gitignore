@@ -1,13 +1,14 @@
-@"
+_lixeira-local/
+enviar para GPT/
 .wrangler/
 node_modules/
+.env
+.env.*
+*.log
 dist/
 build/
 .DS_Store
 Thumbs.db
-.env
-.env.*
-*.log
 *.tmp
 *.temp
 *.bak
@@ -15,5 +16,3 @@ Thumbs.db
 .cache/
 .parcel-cache/
 .vite/
-enviar para GPT/
-"@ | Set-Content .gitignore -Encoding UTF8
